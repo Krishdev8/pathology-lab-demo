@@ -80,7 +80,7 @@ export function Shell({ site, page, children }: { site: Site; page: PageKey; chi
           </nav>
           <LangSwitcher lang={lang} root={site.root} page={page} label={t.langLabel} />
           <a href={waLink(site.wa, hello)} className="hidden min-h-11 items-center gap-2 rounded-full bg-action px-4 text-[15px] font-bold text-white hover:brightness-110 md:inline-flex">
-            <IconWhatsApp className="size-5" />{t.bookWhatsApp}
+            <IconWhatsApp className="size-5" /><span className="xl:hidden 2xl:inline">{t.bookWhatsApp}</span><span className="hidden xl:inline 2xl:hidden">{t.whatsapp}</span>
           </a>
         </div>
         <nav aria-label={t.menu} className="xl:hidden">

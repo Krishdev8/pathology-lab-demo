@@ -271,7 +271,7 @@ function Categories({ site }: { site: Site }) {
   return (
     <section className={`${wrap} py-16`}>
       <SectionHead title={t.catTitle} intro={t.catIntro} />
-      <ul className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+      <ul className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
         {activeGroups.map((g: Group) => {
           const n = tests.filter((x) => x.group === g).length;
           return (
@@ -286,6 +286,14 @@ function Categories({ site }: { site: Site }) {
             </li>
           );
         })}
+        <li>
+          <Link href={`${base}/rates/`} className="flex h-full flex-col items-start gap-3 rounded-2xl bg-navy p-4 text-white hover:bg-brand-dark">
+            <span className="grid size-12 place-items-center rounded-2xl bg-white/15"><IconArrow className="size-6" /></span>
+            <span>
+              <span className="block text-[16px] font-bold leading-snug">{fmt(t.viewAllRates, { n: tests.length })}</span>
+            </span>
+          </Link>
+        </li>
       </ul>
     </section>
   );
