@@ -1,17 +1,9 @@
 @import "tailwindcss";
-@import "@fontsource/plus-jakarta-sans/500.css";
-@import "@fontsource/plus-jakarta-sans/600.css";
-@import "@fontsource/plus-jakarta-sans/700.css";
-@import "@fontsource/plus-jakarta-sans/800.css";
-@import "@fontsource/mukta/400.css";
-@import "@fontsource/mukta/600.css";
-@import "@fontsource/mukta/700.css";
-@import "@fontsource/mukta/800.css";
 
 /* Brand colours come from lab.config.ts through inline CSS variables on <html>.
    Latin text uses Plus Jakarta Sans; Devanagari falls through to Mukta, designed for it. */
 @theme static {
-  --font-sans: "Plus Jakarta Sans", "Mukta", "Noto Sans Devanagari", "Nirmala UI", system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), var(--font-mukta), "Noto Sans Devanagari", "Nirmala UI", system-ui, sans-serif;
   --color-ink: #0d1b2e;
   --color-muted: #4b5b70;
   --color-page: #f5f7fb;
