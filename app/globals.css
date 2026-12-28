@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import "@fontsource/mukta/400.css";
+@import "@fontsource/mukta/600.css";
+@import "@fontsource/mukta/700.css";
+@import "@fontsource/mukta/800.css";
+
+/* Brand colours come from lab.config.ts through inline CSS variables on <html>. */
+@theme {
+  --font-sans: "Mukta", "Noto Sans Devanagari", "Nirmala UI", system-ui, sans-serif;
+  --color-ink: #172433;
+  --color-muted: #4a5a6c;
+  --color-wash: #eef3f9;
+  --color-rule: #d3dce7;
+  --color-brand: var(--brand, #1d4e89);
+  --color-brand-dark: var(--brand-dark, #13355e);
+  --color-action: var(--action, #0f7b45);
+  --color-alert: #b42318;
+  --color-tube-edta: #7b5ea7;
+  --color-tube-fluoride: #7d8590;
+  --color-tube-serum: #d9a520;
+  --color-tube-citrate: #3f87c4;
+  --color-tube-urine: #e3c13b;
+  --color-tube-stool: #8b5e3c;
+  --color-tube-none: #ffffff;
+}
+
+:root { color-scheme: light; }
+html { scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; }
+body {
+  background: #fff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.55;
+  overflow-x: clip;
+}
+:lang(hi), :lang(mr) { line-height: 1.7; }
+* { min-width: 0; }
+.num { font-variant-numeric: tabular-nums lining-nums; }
+
+:focus-visible { outline: 3px solid #f0a202; outline-offset: 2px; border-radius: 4px; }
+
+/* Rate-card row: name ........ price */
+.leader { flex: 1; border-bottom: 2px dotted var(--color-rule); margin: 0 .5rem .45em; min-width: 1rem; }
+
+.scroller { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.scroller::-webkit-scrollbar { display: none; }
+.scroller > * { scroll-snap-align: start; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Print: a clean A4 rate list in the page's language */
+.print-only { display: none; }
+@media print {
+  @page { size: A4; margin: 12mm 12mm 14mm; }
+  body { font-size: 10.5pt; line-height: 1.35; color: #000; }
+  .no-print { display: none !important; }
+  .print-only { display: block !important; }
+  .rate-row[hidden] { display: table-row !important; }
+  .rate-group[hidden] { display: table-row-group !important; }
+  a { color: #000; text-decoration: none; }
+}

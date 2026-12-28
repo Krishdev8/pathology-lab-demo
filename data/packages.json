@@ -1,0 +1,97 @@
+[
+ {
+  "id": "basic",
+  "name": {
+   "en": "Basic health check",
+   "hi": "बेसिक हेल्थ चेकअप",
+   "mr": "बेसिक हेल्थ चेकअप"
+  },
+  "suits": {
+   "en": "Adults who want a yearly check",
+   "hi": "हर साल जांच कराने वाले वयस्क",
+   "mr": "दरवर्षी तपासणी करणारे प्रौढ"
+  },
+  "tests": [
+   "cbc",
+   "fbs",
+   "lipid",
+   "sgpt",
+   "creat",
+   "tsh",
+   "urine"
+  ],
+  "price": 999
+ },
+ {
+  "id": "diabetes",
+  "name": {
+   "en": "Diabetes care",
+   "hi": "डायबिटीज़ केयर",
+   "mr": "मधुमेह काळजी"
+  },
+  "suits": {
+   "en": "People with diabetes, for regular checks",
+   "hi": "डायबिटीज़ वाले लोग, नियमित जांच के लिए",
+   "mr": "मधुमेह असलेले, नियमित तपासणीसाठी"
+  },
+  "tests": [
+   "fbs",
+   "ppbs",
+   "hba1c",
+   "creat",
+   "lipid",
+   "urine"
+  ],
+  "price": 1099
+ },
+ {
+  "id": "women",
+  "name": {
+   "en": "Women's health",
+   "hi": "महिला स्वास्थ्य",
+   "mr": "महिला आरोग्य"
+  },
+  "suits": {
+   "en": "Women of any age, for a yearly check",
+   "hi": "हर उम्र की महिलाएं, सालाना जांच के लिए",
+   "mr": "सर्व वयोगटातील महिला, वार्षिक तपासणीसाठी"
+  },
+  "tests": [
+   "cbc",
+   "tsh",
+   "vitd",
+   "b12",
+   "iron",
+   "ca",
+   "urine"
+  ],
+  "price": 2399
+ },
+ {
+  "id": "senior",
+  "name": {
+   "en": "Senior citizen check",
+   "hi": "वरिष्ठ नागरिक जांच",
+   "mr": "ज्येष्ठ नागरिक तपासणी"
+  },
+  "suits": {
+   "en": "People aged 60 and above",
+   "hi": "60 साल और उससे ऊपर के लोग",
+   "mr": "60 वर्षे व त्यावरील व्यक्ती"
+  },
+  "tests": [
+   "cbc",
+   "fbs",
+   "hba1c",
+   "lipid",
+   "lft",
+   "kft",
+   "tsh",
+   "vitd",
+   "b12",
+   "urine",
+   "ecg"
+  ],
+  "price": 3499
+ }
+]

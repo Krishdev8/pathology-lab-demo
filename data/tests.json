@@ -1,0 +1,951 @@
+[
+ {
+  "id": "cbc",
+  "group": "blood",
+  "short": "CBC",
+  "name": {
+   "en": "Complete blood count",
+   "hi": "पूरा ब्लड काउंट",
+   "mr": "संपूर्ण रक्त तपासणी"
+  },
+  "keywords": [
+   "सीबीसी",
+   "blood count",
+   "हीमोग्लोबिन",
+   "हिमोग्लोबिन",
+   "platelets",
+   "प्लेटलेट"
+  ],
+  "price": 300,
+  "sample": "edta",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": true
+ },
+ {
+  "id": "hb",
+  "group": "blood",
+  "short": "Hb",
+  "name": {
+   "en": "Haemoglobin",
+   "hi": "हीमोग्लोबिन",
+   "mr": "हिमोग्लोबिन"
+  },
+  "keywords": [
+   "hemoglobin",
+   "hb",
+   "खून की कमी"
+  ],
+  "price": 120,
+  "sample": "edta",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "esr",
+  "group": "blood",
+  "short": "ESR",
+  "name": {
+   "en": "Erythrocyte sedimentation rate",
+   "hi": "ईएसआर",
+   "mr": "ईएसआर"
+  },
+  "keywords": [
+   "ईएसआर"
+  ],
+  "price": 120,
+  "sample": "edta",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "bg",
+  "group": "blood",
+  "short": "ABO Rh",
+  "name": {
+   "en": "Blood group",
+   "hi": "ब्लड ग्रुप",
+   "mr": "रक्तगट"
+  },
+  "keywords": [
+   "blood group",
+   "ब्लड ग्रुप",
+   "रक्त गट"
+  ],
+  "price": 120,
+  "sample": "edta",
+  "fasting": 0,
+  "report": "1-hour",
+  "popular": false
+ },
+ {
+  "id": "pt",
+  "group": "blood",
+  "short": "PT INR",
+  "name": {
+   "en": "Prothrombin time",
+   "hi": "प्रोथ्रोम्बिन टाइम",
+   "mr": "प्रोथ्रोम्बिन टाइम"
+  },
+  "keywords": [
+   "inr",
+   "clotting"
+  ],
+  "price": 350,
+  "sample": "citrate",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "fbs",
+  "group": "sugar",
+  "short": "FBS",
+  "name": {
+   "en": "Fasting blood sugar",
+   "hi": "खाली पेट शुगर",
+   "mr": "उपाशीपोटी रक्तातील साखर"
+  },
+  "keywords": [
+   "sugar",
+   "शुगर",
+   "साखर",
+   "diabetes",
+   "डायबिटीज",
+   "मधुमेह",
+   "fasting",
+   "खाली पेट",
+   "उपाशी"
+  ],
+  "price": 80,
+  "sample": "fluoride",
+  "fasting": 10,
+  "report": "1-hour",
+  "popular": true
+ },
+ {
+  "id": "ppbs",
+  "group": "sugar",
+  "short": "PPBS",
+  "name": {
+   "en": "Blood sugar after meal",
+   "hi": "खाने के बाद शुगर",
+   "mr": "जेवणानंतरची रक्तातील साखर"
+  },
+  "keywords": [
+   "sugar",
+   "शुगर",
+   "साखर",
+   "diabetes",
+   "डायबिटीज",
+   "मधुमेह",
+   "pp",
+   "post prandial",
+   "खाने के बाद",
+   "जेवणानंतर"
+  ],
+  "price": 80,
+  "sample": "fluoride",
+  "fasting": 0,
+  "report": "1-hour",
+  "popular": false
+ },
+ {
+  "id": "rbs",
+  "group": "sugar",
+  "short": "RBS",
+  "name": {
+   "en": "Random blood sugar",
+   "hi": "रैंडम शुगर",
+   "mr": "रँडम रक्तातील साखर"
+  },
+  "keywords": [
+   "sugar",
+   "शुगर",
+   "साखर",
+   "diabetes",
+   "डायबिटीज",
+   "मधुमेह",
+   "random"
+  ],
+  "price": 80,
+  "sample": "fluoride",
+  "fasting": 0,
+  "report": "30-min",
+  "popular": false
+ },
+ {
+  "id": "hba1c",
+  "group": "sugar",
+  "short": "HbA1c",
+  "name": {
+   "en": "3-month average sugar",
+   "hi": "3 महीने की औसत शुगर",
+   "mr": "3 महिन्यांची सरासरी साखर"
+  },
+  "keywords": [
+   "sugar",
+   "शुगर",
+   "साखर",
+   "diabetes",
+   "डायबिटीज",
+   "मधुमेह",
+   "a1c",
+   "glycated",
+   "औसत",
+   "सरासरी"
+  ],
+  "price": 450,
+  "sample": "edta",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": true
+ },
+ {
+  "id": "tft",
+  "group": "thyroid",
+  "short": "T3 T4 TSH",
+  "name": {
+   "en": "Thyroid profile",
+   "hi": "थायराइड प्रोफाइल",
+   "mr": "थायरॉईड प्रोफाइल"
+  },
+  "keywords": [
+   "thyroid",
+   "थायराइड",
+   "थायरॉईड",
+   "tft"
+  ],
+  "price": 500,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": true
+ },
+ {
+  "id": "tsh",
+  "group": "thyroid",
+  "short": "TSH",
+  "name": {
+   "en": "Thyroid stimulating hormone",
+   "hi": "टीएसएच (थायराइड)",
+   "mr": "टीएसएच (थायरॉईड)"
+  },
+  "keywords": [
+   "thyroid",
+   "थायराइड",
+   "थायरॉईड",
+   "टीएसएच"
+  ],
+  "price": 250,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "lft",
+  "group": "liver",
+  "short": "LFT",
+  "name": {
+   "en": "Liver function test",
+   "hi": "लिवर की जांच",
+   "mr": "लिव्हर (यकृत) तपासणी"
+  },
+  "keywords": [
+   "liver",
+   "लिवर",
+   "लिव्हर",
+   "यकृत",
+   "sgpt",
+   "sgot"
+  ],
+  "price": 600,
+  "sample": "serum",
+  "fasting": 8,
+  "report": "same-day",
+  "popular": true
+ },
+ {
+  "id": "sgpt",
+  "group": "liver",
+  "short": "SGPT",
+  "name": {
+   "en": "SGPT (ALT)",
+   "hi": "एसजीपीटी",
+   "mr": "एसजीपीटी"
+  },
+  "keywords": [
+   "alt",
+   "liver",
+   "लिवर",
+   "लिव्हर"
+  ],
+  "price": 180,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "bili",
+  "group": "liver",
+  "short": "Bilirubin",
+  "name": {
+   "en": "Bilirubin (total and direct)",
+   "hi": "बिलीरुबिन",
+   "mr": "बिलिरुबिन"
+  },
+  "keywords": [
+   "jaundice",
+   "पीलिया",
+   "कावीळ",
+   "liver"
+  ],
+  "price": 200,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "kft",
+  "group": "kidney",
+  "short": "KFT",
+  "name": {
+   "en": "Kidney function test",
+   "hi": "किडनी की जांच",
+   "mr": "किडनी तपासणी"
+  },
+  "keywords": [
+   "kidney",
+   "किडनी",
+   "मूत्रपिंड",
+   "rft",
+   "renal"
+  ],
+  "price": 600,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": true
+ },
+ {
+  "id": "creat",
+  "group": "kidney",
+  "short": "Creatinine",
+  "name": {
+   "en": "Serum creatinine",
+   "hi": "क्रिएटिनिन",
+   "mr": "क्रिएटिनिन"
+  },
+  "keywords": [
+   "kidney",
+   "किडनी"
+  ],
+  "price": 180,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "urea",
+  "group": "kidney",
+  "short": "BUN",
+  "name": {
+   "en": "Blood urea",
+   "hi": "ब्लड यूरिया",
+   "mr": "ब्लड युरिया"
+  },
+  "keywords": [
+   "urea",
+   "kidney",
+   "किडनी"
+  ],
+  "price": 180,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "ua",
+  "group": "kidney",
+  "short": "Uric acid",
+  "name": {
+   "en": "Uric acid",
+   "hi": "यूरिक एसिड",
+   "mr": "युरिक ॲसिड"
+  },
+  "keywords": [
+   "gout",
+   "यूरिक",
+   "युरिक"
+  ],
+  "price": 200,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "elec",
+  "group": "kidney",
+  "short": "Na K Cl",
+  "name": {
+   "en": "Electrolytes",
+   "hi": "इलेक्ट्रोलाइट्स",
+   "mr": "इलेक्ट्रोलाइट्स"
+  },
+  "keywords": [
+   "sodium",
+   "potassium",
+   "सोडियम",
+   "पोटॅशियम"
+  ],
+  "price": 400,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "lipid",
+  "group": "lipid",
+  "short": "Lipid profile",
+  "name": {
+   "en": "Lipid profile (cholesterol)",
+   "hi": "लिपिड प्रोफाइल (कोलेस्ट्रॉल)",
+   "mr": "लिपिड प्रोफाइल (कोलेस्टेरॉल)"
+  },
+  "keywords": [
+   "cholesterol",
+   "कोलेस्ट्रॉल",
+   "कोलेस्टेरॉल",
+   "triglycerides",
+   "चरबी"
+  ],
+  "price": 500,
+  "sample": "serum",
+  "fasting": 12,
+  "report": "same-day",
+  "popular": true
+ },
+ {
+  "id": "vitd",
+  "group": "vitamins",
+  "short": "Vit D3",
+  "name": {
+   "en": "Vitamin D",
+   "hi": "विटामिन डी",
+   "mr": "व्हिटॅमिन डी"
+  },
+  "keywords": [
+   "vitamin d",
+   "विटामिन",
+   "व्हिटॅमिन",
+   "d3"
+  ],
+  "price": 1100,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "next-day",
+  "popular": true
+ },
+ {
+  "id": "b12",
+  "group": "vitamins",
+  "short": "Vit B12",
+  "name": {
+   "en": "Vitamin B12",
+   "hi": "विटामिन बी12",
+   "mr": "व्हिटॅमिन बी12"
+  },
+  "keywords": [
+   "vitamin b12",
+   "विटामिन",
+   "व्हिटॅमिन",
+   "b 12"
+  ],
+  "price": 900,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "next-day",
+  "popular": false
+ },
+ {
+  "id": "iron",
+  "group": "vitamins",
+  "short": "Iron studies",
+  "name": {
+   "en": "Iron studies",
+   "hi": "आयरन की जांच",
+   "mr": "लोह (आयर्न) तपासणी"
+  },
+  "keywords": [
+   "iron",
+   "आयरन",
+   "लोह",
+   "ferritin"
+  ],
+  "price": 700,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "next-day",
+  "popular": false
+ },
+ {
+  "id": "ca",
+  "group": "vitamins",
+  "short": "Calcium",
+  "name": {
+   "en": "Serum calcium",
+   "hi": "कैल्शियम",
+   "mr": "कॅल्शियम"
+  },
+  "keywords": [
+   "calcium",
+   "कैल्शियम",
+   "कॅल्शियम"
+  ],
+  "price": 200,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "ns1",
+  "group": "fever",
+  "short": "Dengue NS1",
+  "name": {
+   "en": "Dengue NS1 antigen",
+   "hi": "डेंगू NS1",
+   "mr": "डेंग्यू NS1"
+  },
+  "keywords": [
+   "dengue",
+   "डेंगू",
+   "डेंग्यू",
+   "fever",
+   "बुखार",
+   "ताप"
+  ],
+  "price": 600,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": true
+ },
+ {
+  "id": "dab",
+  "group": "fever",
+  "short": "Dengue IgG IgM",
+  "name": {
+   "en": "Dengue antibodies",
+   "hi": "डेंगू एंटीबॉडी",
+   "mr": "डेंग्यू अँटिबॉडी"
+  },
+  "keywords": [
+   "dengue",
+   "डेंगू",
+   "डेंग्यू",
+   "fever",
+   "बुखार",
+   "ताप"
+  ],
+  "price": 800,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "mal",
+  "group": "fever",
+  "short": "MP",
+  "name": {
+   "en": "Malaria test",
+   "hi": "मलेरिया की जांच",
+   "mr": "मलेरिया तपासणी"
+  },
+  "keywords": [
+   "malaria",
+   "मलेरिया",
+   "fever",
+   "बुखार",
+   "ताप"
+  ],
+  "price": 350,
+  "sample": "edta",
+  "fasting": 0,
+  "report": "1-hour",
+  "popular": false
+ },
+ {
+  "id": "widal",
+  "group": "fever",
+  "short": "Widal",
+  "name": {
+   "en": "Widal (typhoid)",
+   "hi": "विडाल (टाइफाइड)",
+   "mr": "विडाल (टायफॉइड)"
+  },
+  "keywords": [
+   "typhoid",
+   "टाइफाइड",
+   "टायफॉइड",
+   "fever",
+   "बुखार",
+   "ताप"
+  ],
+  "price": 200,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "crp",
+  "group": "fever",
+  "short": "CRP",
+  "name": {
+   "en": "C-reactive protein",
+   "hi": "सीआरपी",
+   "mr": "सीआरपी"
+  },
+  "keywords": [
+   "crp",
+   "सीआरपी"
+  ],
+  "price": 400,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "urine",
+  "group": "urine",
+  "short": "Urine R/M",
+  "name": {
+   "en": "Urine routine",
+   "hi": "पेशाब की जांच",
+   "mr": "लघवी तपासणी"
+  },
+  "keywords": [
+   "urine",
+   "पेशाब",
+   "लघवी",
+   "मूत्र"
+  ],
+  "price": 150,
+  "sample": "urine",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": true
+ },
+ {
+  "id": "ucs",
+  "group": "urine",
+  "short": "Urine C/S",
+  "name": {
+   "en": "Urine culture",
+   "hi": "पेशाब कल्चर",
+   "mr": "लघवी कल्चर"
+  },
+  "keywords": [
+   "urine",
+   "पेशाब",
+   "लघवी",
+   "culture"
+  ],
+  "price": 650,
+  "sample": "urine",
+  "fasting": 0,
+  "report": "2-days",
+  "popular": false
+ },
+ {
+  "id": "stool",
+  "group": "urine",
+  "short": "Stool R/M",
+  "name": {
+   "en": "Stool routine",
+   "hi": "मल की जांच",
+   "mr": "शौच तपासणी"
+  },
+  "keywords": [
+   "stool",
+   "मल",
+   "शौच",
+   "संडास"
+  ],
+  "price": 150,
+  "sample": "stool",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "upt",
+  "group": "urine",
+  "short": "UPT",
+  "name": {
+   "en": "Urine pregnancy test",
+   "hi": "प्रेगनेंसी टेस्ट (पेशाब)",
+   "mr": "गर्भधारणा चाचणी (लघवी)"
+  },
+  "keywords": [
+   "pregnancy",
+   "प्रेगनेंसी",
+   "गर्भधारणा",
+   "गर्भ"
+  ],
+  "price": 150,
+  "sample": "urine",
+  "fasting": 0,
+  "report": "30-min",
+  "popular": false
+ },
+ {
+  "id": "prl",
+  "group": "hormones",
+  "short": "Prolactin",
+  "name": {
+   "en": "Prolactin",
+   "hi": "प्रोलैक्टिन",
+   "mr": "प्रोलॅक्टिन"
+  },
+  "keywords": [
+   "hormone",
+   "हार्मोन",
+   "हॉर्मोन"
+  ],
+  "price": 450,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "fshlh",
+  "group": "hormones",
+  "short": "FSH LH",
+  "name": {
+   "en": "FSH and LH",
+   "hi": "एफएसएच और एलएच",
+   "mr": "एफएसएच आणि एलएच"
+  },
+  "keywords": [
+   "hormone",
+   "हार्मोन",
+   "हॉर्मोन",
+   "pcod",
+   "pcos"
+  ],
+  "price": 700,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "testo",
+  "group": "hormones",
+  "short": "Testosterone",
+  "name": {
+   "en": "Testosterone",
+   "hi": "टेस्टोस्टेरोन",
+   "mr": "टेस्टोस्टेरॉन"
+  },
+  "keywords": [
+   "hormone",
+   "हार्मोन",
+   "हॉर्मोन"
+  ],
+  "price": 600,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "bhcg",
+  "group": "hormones",
+  "short": "Beta hCG",
+  "name": {
+   "en": "Beta hCG (pregnancy blood test)",
+   "hi": "बीटा एचसीजी (प्रेगनेंसी)",
+   "mr": "बीटा एचसीजी (गर्भधारणा)"
+  },
+  "keywords": [
+   "pregnancy",
+   "प्रेगनेंसी",
+   "गर्भधारणा",
+   "hcg"
+  ],
+  "price": 600,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "same-day",
+  "popular": false
+ },
+ {
+  "id": "psa",
+  "group": "hormones",
+  "short": "PSA",
+  "name": {
+   "en": "Prostate specific antigen",
+   "hi": "पीएसए",
+   "mr": "पीएसए"
+  },
+  "keywords": [
+   "prostate",
+   "प्रोस्टेट"
+  ],
+  "price": 650,
+  "sample": "serum",
+  "fasting": 0,
+  "report": "next-day",
+  "popular": false
+ },
+ {
+  "id": "usgabd",
+  "group": "sonography",
+  "short": "USG Abdomen",
+  "name": {
+   "en": "Sonography, whole abdomen",
+   "hi": "पेट की सोनोग्राफी",
+   "mr": "पोटाची सोनोग्राफी"
+  },
+  "keywords": [
+   "sonography",
+   "सोनोग्राफी",
+   "ultrasound",
+   "usg",
+   "पेट",
+   "पोट"
+  ],
+  "price": 1200,
+  "sample": "none",
+  "fasting": 6,
+  "report": "30-min",
+  "popular": true
+ },
+ {
+  "id": "usgpel",
+  "group": "sonography",
+  "short": "USG Pelvis",
+  "name": {
+   "en": "Sonography, pelvis",
+   "hi": "पेल्विस की सोनोग्राफी",
+   "mr": "ओटीपोटाची सोनोग्राफी"
+  },
+  "keywords": [
+   "sonography",
+   "सोनोग्राफी",
+   "ultrasound",
+   "usg"
+  ],
+  "price": 1000,
+  "sample": "none",
+  "fasting": 0,
+  "report": "30-min",
+  "popular": false
+ },
+ {
+  "id": "usgobs",
+  "group": "sonography",
+  "short": "USG Obstetric",
+  "name": {
+   "en": "Pregnancy sonography",
+   "hi": "गर्भावस्था की सोनोग्राफी",
+   "mr": "गरोदरपणातील सोनोग्राफी"
+  },
+  "keywords": [
+   "sonography",
+   "सोनोग्राफी",
+   "pregnancy",
+   "प्रेगनेंसी",
+   "गरोदर",
+   "usg"
+  ],
+  "price": 1500,
+  "sample": "none",
+  "fasting": 0,
+  "report": "30-min",
+  "popular": false
+ },
+ {
+  "id": "cxr",
+  "group": "xray",
+  "short": "X-ray chest",
+  "name": {
+   "en": "Chest X-ray (PA view)",
+   "hi": "छाती का एक्स-रे",
+   "mr": "छातीचा एक्स-रे"
+  },
+  "keywords": [
+   "xray",
+   "x ray",
+   "एक्स-रे",
+   "एक्सरे",
+   "छाती"
+  ],
+  "price": 400,
+  "sample": "none",
+  "fasting": 0,
+  "report": "1-hour",
+  "popular": true
+ },
+ {
+  "id": "xknee",
+  "group": "xray",
+  "short": "X-ray knee",
+  "name": {
+   "en": "Knee X-ray (both views)",
+   "hi": "घुटने का एक्स-रे",
+   "mr": "गुडघ्याचा एक्स-रे"
+  },
+  "keywords": [
+   "xray",
+   "x ray",
+   "एक्स-रे",
+   "एक्सरे",
+   "घुटना",
+   "गुडघा"
+  ],
+  "price": 500,
+  "sample": "none",
+  "fasting": 0,
+  "report": "1-hour",
+  "popular": false
+ },
+ {
+  "id": "ecg",
+  "group": "ecg",
+  "short": "ECG",
+  "name": {
+   "en": "ECG (12 lead)",
+   "hi": "ईसीजी",
+   "mr": "ईसीजी"
+  },
+  "keywords": [
+   "ecg",
+   "ekg",
+   "ईसीजी",
+   "heart",
+   "दिल",
+   "हृदय"
+  ],
+  "price": 300,
+  "sample": "none",
+  "fasting": 0,
+  "report": "30-min",
+  "popular": true
+ }
+]
