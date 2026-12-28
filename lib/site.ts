@@ -1,6 +1,6 @@
 import { lab, type Lang } from "@/lab.config";
 import { dicts, type Dict } from "./i18n";
-import { demoLabs } from "./data";
+import { demoLabsForBuild as demoLabs } from "./data";
 
 export type Site = {
   lang: Lang;

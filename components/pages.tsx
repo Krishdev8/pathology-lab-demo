@@ -10,6 +10,7 @@ import { OpenStatus } from "./OpenStatus";
 import { HomeSearch } from "./HomeSearch";
 import { RateTable } from "./RateTable";
 import { CollectionForm } from "./CollectionForm";
+import { haystack } from "@/lib/search";
 import { IconMap, IconPhone, IconWhatsApp, IconHome } from "./icons";
 
 const wrap = "mx-auto max-w-6xl px-4";
@@ -246,7 +247,7 @@ export function RatesPage({ site }: { site: Site }) {
             </ul>
           </details>
         </div>
-        <RateTable tests={tests} groups={activeGroups} lang={lang} t={t} dicts={dicts} labName={site.name} wa={site.wa} />
+        <RateTable tests={tests} groups={activeGroups} lang={lang} t={t} hay={Object.fromEntries(tests.map((x) => [x.id, haystack(x, dicts)]))} labName={site.name} wa={site.wa} />
         <p className="print-only mt-3 text-[9pt]">{t.printFoot}</p>
         <p className="no-print mt-6 pb-10 text-[15px] text-muted">{t.footNoAdvice}</p>
       </div>

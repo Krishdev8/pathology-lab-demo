@@ -1,35 +1,24 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import type { Lang } from "@/lab.config";
 import type { Group, Test } from "@/lib/schema";
 import { fmt, rupee, type Dict } from "@/lib/i18n";
+import { matches } from "@/lib/search";
 import { waLink } from "@/lib/site";
 import { IconPrint, IconSearch, IconShare, IconWhatsApp } from "./icons";
-
-const norm = (s: string) => s.normalize("NFC").toLowerCase().replace(/[\s\-.,/()'’‍‌]+/g, "");
-
-export function haystack(t: Test, d: Record<Lang, Dict>) {
-  return norm(
-    [t.short, t.name.en, t.name.hi, t.name.mr, ...t.keywords, d.en.groups[t.group], d.hi.groups[t.group], d.mr.groups[t.group]].join("|"),
-  );
-}
-
-export function matches(hay: string, q: string) {
-  const tokens = q.split(/\s+/).map(norm).filter(Boolean);
-  return tokens.every((tok) => hay.includes(tok));
-}
 
 type Props = {
   tests: Test[];
   groups: Group[];
   lang: Lang;
   t: Dict;
-  dicts: Record<Lang, Dict>;
+  /** search text per test id, built on the server */
+  hay: Record<string, string>;
   labName: string;
   wa: string | null;
 };
 
-export function RateTable({ tests, groups, lang, t, dicts, labName, wa }: Props) {
+export function RateTable({ tests, groups, lang, t, hay, labName, wa }: Props) {
   const [q, setQ] = useState("");
   const [group, setGroup] = useState<Group | "all">("all");
   const [sel, setSel] = useState<string[]>([]);
@@ -42,8 +31,7 @@ export function RateTable({ tests, groups, lang, t, dicts, labName, wa }: Props)
     if (p) setQ(p);
   }, []);
 
-  const hay = useMemo(() => new Map(tests.map((x) => [x.id, haystack(x, dicts)])), [tests, dicts]);
-  const visible = (x: Test) => (group === "all" || x.group === group) && (!q.trim() || matches(hay.get(x.id)!, q));
+  const visible = (x: Test) => (group === "all" || x.group === group) && (!q.trim() || matches(hay[x.id], q));
   const shown = tests.filter(visible);
   const chosen = tests.filter((x) => sel.includes(x.id));
   const total = chosen.reduce((a, x) => a + x.price, 0);

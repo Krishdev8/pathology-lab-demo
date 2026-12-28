@@ -17,3 +17,8 @@ export const packages = data.packages;
 export const demoLabs = data.demoLabs;
 export const activeGroups: Group[] = groups.filter((g) => tests.some((t) => t.group === g));
 export const testById = new Map(tests.map((t) => [t.id, t]));
+
+/** Static export needs at least one demo route. With no demo labs (or a live client site) one placeholder
+ *  is built and scripts/postbuild.mjs then removes the whole /demo folder from out/. */
+const placeholder = { slug: "placeholder", name: "Sample Lab", area: "Pune" };
+export const demoLabsForBuild = demoLabs.length ? demoLabs : [placeholder];
