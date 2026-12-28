@@ -54,9 +54,10 @@ export const lab = {
   holidays: ["2027-01-26", "2027-03-03"],
 
   colors: {
-    brand: "#1d4e89", // header, headings, prices
-    brandDark: "#13355e",
-    action: "#0f7b45", // WhatsApp and open-now
+    brand: "#1b4fa8", // buttons, links, prices
+    brandDark: "#0f2f6b",
+    navy: "#0b1f44", // hero and footer background
+    action: "#0e7a49", // WhatsApp and open-now
   },
   /** Put the lab's logo in /public and set its path, or leave empty to use the initials mark. */
   logo: "",

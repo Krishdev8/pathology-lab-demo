@@ -30,3 +30,27 @@ export const IconHome = ({ className }: P) => (
 export const IconCheck = ({ className }: P) => (
   <svg {...base} className={className} strokeWidth={3}><path d="m5 12 5 5 9-10" /></svg>
 );
+export const IconClock = ({ className }: P) => (
+  <svg {...base} className={className}><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+);
+export const IconCalendar = ({ className }: P) => (
+  <svg {...base} className={className}><rect x="3.5" y="5" width="17" height="15" rx="2.5" /><path d="M8 3v4M16 3v4M3.5 10h17" /></svg>
+);
+export const IconLang = ({ className }: P) => (
+  <svg {...base} className={className}><path d="M4 5h9M8.5 3v2M6 5c.5 3 2.5 6 5.5 7.5M11 5c-.5 3-2.5 6-6 8M13 21l4-10 4 10M14.5 17.5h5" /></svg>
+);
+export const IconRupee = ({ className }: P) => (
+  <svg {...base} className={className}><path d="M7 4h10M7 8.5h10M7 4h3.5a4.5 4.5 0 0 1 0 9H7l7 7" /></svg>
+);
+export const IconChevron = ({ className }: P) => (
+  <svg {...base} className={className}><path d="m6 9 6 6 6-6" /></svg>
+);
+export const IconArrow = ({ className }: P) => (
+  <svg {...base} className={className}><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+);
+export const IconUser = ({ className }: P) => (
+  <svg {...base} className={className}><circle cx="12" cy="8" r="4" /><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6" /></svg>
+);
+export const IconImage = ({ className }: P) => (
+  <svg {...base} className={className}><rect x="3" y="4" width="18" height="16" rx="2.5" /><circle cx="9" cy="10" r="2" /><path d="m21 16-5-5-9 9" /></svg>
+);

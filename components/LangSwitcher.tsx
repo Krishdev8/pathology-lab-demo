@@ -9,7 +9,7 @@ const full: Record<Lang, string> = { en: "English", hi: "हिंदी", mr: "
 /** Visible switcher; remembers the choice so the root URL opens in it next time. */
 export function LangSwitcher({ lang, root, page, label }: { lang: Lang; root: string; page: string; label: string }) {
   return (
-    <nav aria-label={label} className="flex rounded-lg border border-rule bg-white p-0.5">
+    <nav aria-label={label} className="flex rounded-full border border-rule bg-page p-1">
       {langs.map((l) => (
         <Link
           key={l}
@@ -19,8 +19,8 @@ export function LangSwitcher({ lang, root, page, label }: { lang: Lang; root: st
           aria-label={full[l]}
           aria-current={l === lang ? "true" : undefined}
           onClick={() => { try { localStorage.setItem("lang", l); } catch {} }}
-          className={`flex min-h-11 min-w-11 items-center justify-center rounded-md px-2.5 text-[15px] font-semibold ${
-            l === lang ? "bg-brand text-white" : "text-ink hover:bg-wash"
+          className={`flex min-h-11 min-w-11 items-center justify-center rounded-full px-3 text-[14.5px] font-bold ${
+            l === lang ? "bg-white text-brand-dark shadow-sm" : "text-muted hover:text-ink"
           }`}
         >
           {short[l]}

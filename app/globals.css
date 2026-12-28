@@ -1,20 +1,28 @@
 @import "tailwindcss";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/plus-jakarta-sans/800.css";
 @import "@fontsource/mukta/400.css";
 @import "@fontsource/mukta/600.css";
 @import "@fontsource/mukta/700.css";
 @import "@fontsource/mukta/800.css";
 
-/* Brand colours come from lab.config.ts through inline CSS variables on <html>. */
+/* Brand colours come from lab.config.ts through inline CSS variables on <html>.
+   Latin text uses Plus Jakarta Sans; Devanagari falls through to Mukta, designed for it. */
 @theme static {
-  --font-sans: "Mukta", "Noto Sans Devanagari", "Nirmala UI", system-ui, sans-serif;
-  --color-ink: #172433;
-  --color-muted: #4a5a6c;
-  --color-wash: #eef3f9;
-  --color-rule: #d3dce7;
-  --color-brand: var(--brand, #1d4e89);
-  --color-brand-dark: var(--brand-dark, #13355e);
-  --color-action: var(--action, #0f7b45);
+  --font-sans: "Plus Jakarta Sans", "Mukta", "Noto Sans Devanagari", "Nirmala UI", system-ui, sans-serif;
+  --color-ink: #0d1b2e;
+  --color-muted: #4b5b70;
+  --color-page: #f5f7fb;
+  --color-sky: #e9f1fd;
+  --color-rule: #dbe3ee;
+  --color-brand: var(--brand, #1b4fa8);
+  --color-brand-dark: var(--brand-dark, #0f2f6b);
+  --color-navy: var(--navy, #0b1f44);
+  --color-action: var(--action, #0e7a49);
   --color-alert: #b42318;
+  --color-gold: #f4b740;
   --color-tube-edta: #7b5ea7;
   --color-tube-fluoride: #7d8590;
   --color-tube-serum: #d9a520;
@@ -22,6 +30,7 @@
   --color-tube-urine: #e3c13b;
   --color-tube-stool: #8b5e3c;
   --color-tube-none: #ffffff;
+  --shadow-card: 0 1px 2px rgba(13, 27, 46, .05), 0 10px 30px -12px rgba(13, 27, 46, .14);
 }
 
 :root { color-scheme: light; }
@@ -33,40 +42,62 @@ body {
   font-size: 17px;
   line-height: 1.55;
   overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
 }
 body:lang(hi), body:lang(mr) { line-height: 1.7; }
 * { min-width: 0; }
+h1, h2, h3 { letter-spacing: -0.02em; }
+:lang(hi) h1, :lang(hi) h2, :lang(hi) h3, :lang(mr) h1, :lang(mr) h2, :lang(mr) h3 { letter-spacing: 0; }
 .num { font-variant-numeric: tabular-nums lining-nums; }
 
-:focus-visible { outline: 3px solid #f0a202; outline-offset: 2px; border-radius: 4px; }
-
-/* Rate-card row: name ........ price */
-.leader { flex: 1; border-bottom: 2px dotted var(--color-rule); margin: 0 .5rem .45em; min-width: 1rem; }
+:focus-visible { outline: 3px solid #f4b740; outline-offset: 2px; border-radius: 6px; }
 
 .scroller { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .scroller::-webkit-scrollbar { display: none; }
 .scroller > * { scroll-snap-align: start; }
 
+/* Hero field: deep navy with soft light, no purple */
+.hero-field {
+  background:
+    radial-gradient(60% 80% at 85% 10%, rgba(64, 132, 255, .35), transparent 60%),
+    radial-gradient(50% 60% at 0% 100%, rgba(18, 160, 120, .18), transparent 60%),
+    var(--color-navy);
+}
+.dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, .12) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.float-card { box-shadow: 0 18px 40px -12px rgba(11, 31, 68, .35); }
+@media (prefers-reduced-motion: no-preference) {
+  .float-a { animation: floaty 6s ease-in-out infinite; }
+  .float-b { animation: floaty 7s ease-in-out -2s infinite; }
+  @keyframes floaty { 50% { transform: translateY(-6px); } }
+}
+
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+details[open] .chev { transform: rotate(180deg); }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Keep the demo label clear of the selected-tests bar */
+.demo-label { bottom: 76px; }
+body:has(.sel-bar) .demo-label { bottom: 160px; }
+@media (min-width: 768px) {
+  .demo-label { bottom: 16px; }
+  body:has(.sel-bar) .demo-label { bottom: 104px; }
 }
 
 /* Print: a clean A4 rate list in the page's language */
 .print-only { display: none; }
 @media print {
   @page { size: A4; margin: 12mm 12mm 14mm; }
-  body { font-size: 10.5pt; line-height: 1.35; color: #000; }
+  body { font-size: 10.5pt; line-height: 1.35; color: #000; background: #fff; }
   .no-print { display: none !important; }
   .print-only { display: block !important; }
   .rate-row[hidden] { display: table-row !important; }
   .rate-group[hidden] { display: table-row-group !important; }
   a { color: #000; text-decoration: none; }
-}
-
-/* Keep the demo label clear of the selected-tests bar */
-.demo-label { bottom: 76px; }
-body:has(.sel-bar) .demo-label { bottom: 150px; }
-@media (min-width: 768px) {
-  .demo-label { bottom: 16px; }
-  body:has(.sel-bar) .demo-label { bottom: 88px; }
 }
