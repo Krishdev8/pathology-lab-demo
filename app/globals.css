@@ -5,7 +5,7 @@
 @import "@fontsource/mukta/800.css";
 
 /* Brand colours come from lab.config.ts through inline CSS variables on <html>. */
-@theme {
+@theme static {
   --font-sans: "Mukta", "Noto Sans Devanagari", "Nirmala UI", system-ui, sans-serif;
   --color-ink: #172433;
   --color-muted: #4a5a6c;
@@ -61,4 +61,12 @@ body {
   .rate-row[hidden] { display: table-row !important; }
   .rate-group[hidden] { display: table-row-group !important; }
   a { color: #000; text-decoration: none; }
+}
+
+/* Keep the demo label clear of the selected-tests bar */
+.demo-label { bottom: 76px; }
+body:has(.sel-bar) .demo-label { bottom: 150px; }
+@media (min-width: 768px) {
+  .demo-label { bottom: 16px; }
+  body:has(.sel-bar) .demo-label { bottom: 88px; }
 }

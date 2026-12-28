@@ -62,7 +62,7 @@ export function RateTable({ tests, groups, lang, t, hay, labName, wa }: Props) {
 
   return (
     <div>
-      <div className="no-print sticky top-[106px] z-20 -mx-4 border-b border-rule bg-white px-4 pb-3 pt-2">
+      <div className="no-print sticky top-0 z-20 -mx-4 border-b border-rule bg-white px-4 pb-3 pt-2">
         <label htmlFor="rate-q" className="sr-only">{t.searchLabel}</label>
         <div className="relative">
           <IconSearch className="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 text-muted" />
@@ -193,7 +193,7 @@ export function RateTable({ tests, groups, lang, t, hay, labName, wa }: Props) {
       </table>
 
       {chosen.length > 0 && (
-        <div className="no-print fixed inset-x-0 bottom-16 z-30 border-t-2 border-brand bg-white shadow-[0_-6px_20px_rgba(19,53,94,.12)] md:bottom-0">
+        <div className="sel-bar no-print fixed inset-x-0 bottom-16 z-30 border-t-2 border-brand bg-white shadow-[0_-6px_20px_rgba(19,53,94,.12)] md:bottom-0">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3">
             <p className="flex-1 text-[16px]">
               <span className="font-semibold">{fmt(t.selected, { n: chosen.length })}</span>

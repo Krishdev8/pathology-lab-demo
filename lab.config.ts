@@ -20,9 +20,9 @@ export const lab = {
   /** Shown under the name and in the hero. */
   area: { en: "Kondhwa, Pune", hi: "कोंढवा, पुणे", mr: "कोंढवा, पुणे" } satisfies L10n,
   tagline: {
-    en: "Blood tests, sonography and X-ray with clear rates. Reports on WhatsApp.",
-    hi: "खून की जांच, सोनोग्राफी और एक्स-रे, साफ़ दरों के साथ। रिपोर्ट WhatsApp पर।",
-    mr: "रक्त तपासणी, सोनोग्राफी आणि एक्स-रे, स्पष्ट दरांसह. रिपोर्ट WhatsApp वर.",
+    en: "Clear rates for every test, reports on WhatsApp and sample collection from your home.",
+    hi: "हर जांच की साफ़ दर, रिपोर्ट WhatsApp पर और घर से सैंपल कलेक्शन।",
+    mr: "प्रत्येक तपासणीचा स्पष्ट दर, रिपोर्ट WhatsApp वर आणि घरून नमुना संकलन.",
   } satisfies L10n,
 
   /** Digits with country code, no + or spaces. Ignored in demo mode (see .env). */

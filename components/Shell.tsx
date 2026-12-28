@@ -26,7 +26,7 @@ export function Shell({ site, page, children }: { site: Site; page: PageKey; chi
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-white focus:p-3">
         {t.skip}
       </a>
-      <header className="no-print sticky top-0 z-30 border-b border-rule bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
+      <header className="no-print relative z-30 border-b border-rule bg-white">
         <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-2.5">
           <Link href={`${base}/`} className="flex min-h-11 flex-1 items-center gap-3">
             {lab.logo && !site.isDemoLink ? (
@@ -82,7 +82,7 @@ export function Shell({ site, page, children }: { site: Site; page: PageKey; chi
       {site.demo && (
         <p
           role="note"
-          className="no-print fixed bottom-[76px] left-1/2 z-40 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#e2c46c] bg-[#fff6d9] px-3.5 py-1 text-[13px] font-semibold text-[#5c4300] shadow-sm md:bottom-4 md:left-4 md:translate-x-0"
+          className="demo-label no-print fixed left-1/2 z-40 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#e2c46c] bg-[#fff6d9] px-3.5 py-1 text-[13px] font-semibold text-[#5c4300] shadow-sm md:left-4 md:translate-x-0"
         >
           {t.demoLabel}
         </p>
