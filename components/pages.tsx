@@ -218,7 +218,7 @@ function Hero({ site }: { site: Site }) {
         </div>
 
         <div className="relative mx-auto w-full max-w-[520px]">
-          <div className="rounded-[32px] bg-gradient-to-b from-[#eef4ff] to-[#dce8fb] px-6 pb-4 pt-12 shadow-[0_30px_80px_-30px_rgba(0,0,0,.6)] ring-1 ring-white/30">
+          <div className="rounded-[32px] bg-gradient-to-b from-[#eef4ff] to-[#dce8fb] px-6 pb-16 pt-12 shadow-[0_30px_80px_-30px_rgba(0,0,0,.6)] ring-1 ring-white/30">
             <TubeRack className="mx-auto w-full max-w-[420px]" labels={["CBC", t.groups.sugar, t.groups.thyroid, "PT INR", t.samples.urine]} />
           </div>
           <div className="float-card float-a absolute -left-2 top-4 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-ink sm:-left-8">
@@ -385,13 +385,13 @@ function LabSlots({ site }: { site: Site }) {
     <section className={`${wrap} py-16`}>
       <SectionHead title={t.labTitle} />
       <div className="mt-8 grid gap-4 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
-        <div className="grid gap-4 sm:grid-cols-3">
+        <div className="grid grid-cols-3 gap-2 sm:gap-4">
           {t.labRooms.map((r) => (
-            <div key={r} className="grid aspect-[4/5] place-items-center rounded-3xl border-2 border-dashed border-rule bg-page p-4 text-center">
+            <div key={r} className="grid aspect-square place-items-center rounded-2xl border-2 border-dashed border-rule bg-page p-2 text-center sm:aspect-[4/5] sm:rounded-3xl sm:p-4">
               <div>
                 <IconImage className="mx-auto size-8 text-muted" />
-                <p className="mt-2 font-bold">{r}</p>
-                <p className="text-[14px] text-muted">{t.photoHint}</p>
+                <p className="mt-2 text-[14px] font-bold leading-snug sm:text-[16px]">{r}</p>
+                <p className="hidden text-[14px] text-muted sm:block">{t.photoHint}</p>
               </div>
             </div>
           ))}

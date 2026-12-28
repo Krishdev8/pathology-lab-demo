@@ -142,7 +142,7 @@ const en = {
   add: "Add",
   added: "Added",
   save: "Save ₹{p}",
-  reportIn: "Report in {t}",
+  reportIn: "Report: {t}",
   whyTitle: "What you get here",
   why: [
     ["Clear rates", "Every rate is on this website, so there are no surprises at the counter."],
@@ -306,7 +306,7 @@ const hi: Dict = {
   add: "जोड़ें",
   added: "जोड़ा गया",
   save: "₹{p} की बचत",
-  reportIn: "रिपोर्ट {t} में",
+  reportIn: "रिपोर्ट: {t}",
   whyTitle: "यहां आपको क्या मिलता है",
   why: [
     ["साफ़ दरें", "हर दर इस वेबसाइट पर है, काउंटर पर कोई हैरानी नहीं।"],
@@ -468,7 +468,7 @@ const mr: Dict = {
   add: "जोडा",
   added: "जोडले",
   save: "₹{p} ची बचत",
-  reportIn: "रिपोर्ट {t} मध्ये",
+  reportIn: "रिपोर्ट: {t}",
   whyTitle: "इथे तुम्हाला काय मिळते",
   why: [
     ["स्पष्ट दर", "प्रत्येक दर या वेबसाइटवर आहे, काउंटरवर कोणतेही आश्चर्य नाही."],
