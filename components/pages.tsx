@@ -56,7 +56,7 @@ function Contact({ site }: { site: Site }) {
       <h2 className="text-2xl font-bold">{t.address}</h2>
       <p className="mt-3 text-[17px]">{site.isDemoLink ? site.area : lab.address[lang]}</p>
       <div className="mt-4 flex flex-wrap gap-2">
-        <a href={lab.mapLink} target="_blank" rel="noopener" className="inline-flex min-h-12 items-center gap-2 rounded-lg border-2 border-brand px-4 font-semibold text-brand-dark hover:bg-wash">
+        <a href={site.isDemoLink ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.area)}` : lab.mapLink} target="_blank" rel="noopener" className="inline-flex min-h-12 items-center gap-2 rounded-lg border-2 border-brand px-4 font-semibold text-brand-dark hover:bg-wash">
           <IconMap className="size-5" />{t.openMaps}
         </a>
         {site.phone && (
@@ -124,7 +124,7 @@ export function HomePage({ site }: { site: Site }) {
     <Shell site={site} page="">
       {jsonLd(site)}
       <section className="bg-white">
-        <div className={`${wrap} grid items-center gap-6 py-6 md:grid-cols-[minmax(0,1.15fr)_minmax(0,.85fr)] md:gap-10 md:py-12`}>
+        <div className={`${wrap} grid items-center gap-6 py-6 md:py-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,.85fr)] lg:gap-10 lg:py-12`}>
           <div>
             <p className="text-[16px]"><OpenStatus t={t} lang={lang} fallback={todayRange(site)} /></p>
             <h1 className="mt-3 text-[34px] font-extrabold leading-[1.08] text-ink sm:text-[46px] lg:text-[52px]">{fmt(t.heroTitle, { area: site.area })}</h1>
@@ -137,7 +137,7 @@ export function HomePage({ site }: { site: Site }) {
               <WaButton big site={site} label={t.whatsappUs} text={fmt(t.wa.hello, { lab: site.name })} />
             </div>
           </div>
-          <div className="rounded-3xl bg-wash px-4 pb-3 pt-6 sm:px-8">
+          <div className="rounded-3xl bg-wash px-4 pb-3 pt-6 sm:px-8 md:mx-auto md:w-full md:max-w-xl lg:max-w-none">
             <TubeRack className="mx-auto w-full max-w-[420px]" labels={["CBC", t.groups.sugar, t.groups.thyroid, "PT INR", t.samples.urine]} />
           </div>
         </div>
