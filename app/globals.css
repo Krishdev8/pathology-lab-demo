@@ -34,7 +34,7 @@ body {
   line-height: 1.55;
   overflow-x: clip;
 }
-:lang(hi), :lang(mr) { line-height: 1.7; }
+body:lang(hi), body:lang(mr) { line-height: 1.7; }
 * { min-width: 0; }
 .num { font-variant-numeric: tabular-nums lining-nums; }
 
