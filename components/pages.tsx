@@ -23,6 +23,11 @@ import {
 const wrap = "mx-auto max-w-6xl px-4";
 const h2 = "text-[28px] font-extrabold leading-[1.15] text-ink sm:text-[36px]";
 
+/** Keeps hyphenated words such as X-ray on one line. */
+function noBreak(text: string) {
+  return text.split(/(\S+-\S+)/).map((part, i) => (i % 2 ? <span key={i} className="whitespace-nowrap">{part}</span> : part));
+}
+
 function monRange(site: Site) {
   const mon = lab.timings[1];
   return mon ? `${clock(mon.open, site.lang)} – ${clock(mon.close, site.lang)}` : "";
@@ -193,7 +198,7 @@ function Hero({ site }: { site: Site }) {
           <p className="inline-flex items-center rounded-full bg-white/10 px-3.5 py-1.5 text-[15px] ring-1 ring-white/15 [&_strong]:text-[#6ee7b7] [&_.text-alert]:text-[#fca5a5] [&_.text-muted]:text-white/75 [&_.bg-action]:bg-[#6ee7b7] [&_.bg-alert]:bg-[#fca5a5]">
             <OpenStatus t={t} lang={lang} fallback={monRange(site)} />
           </p>
-          <h1 className="mt-5 text-[36px] font-extrabold leading-[1.06] sm:text-[50px] lg:text-[58px]">{fmt(t.heroTitle, { area: site.area })}</h1>
+          <h1 className="mt-5 text-balance text-[36px] font-extrabold leading-[1.06] sm:text-[50px] lg:text-[56px]">{noBreak(fmt(t.heroTitle, { area: site.area }))}</h1>
           <p className="mt-4 max-w-[36rem] text-[18px] text-white/80">{lab.tagline[lang]}</p>
           <div className="mt-7 max-w-xl">
             <HomeSearch action={`${base}/rates/`} label={t.searchLabel} placeholder={t.searchPlaceholder} button={t.search} />
@@ -224,7 +229,7 @@ function Hero({ site }: { site: Site }) {
             </span>
           </div>
           {lab.services.homeCollection && (
-            <div className="float-card float-b absolute -bottom-6 -right-2 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-ink sm:-right-6">
+            <div className="float-card float-b absolute -bottom-10 -right-2 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-ink sm:-right-6">
               <span className="grid size-10 place-items-center rounded-full bg-sky text-brand"><IconHome className="size-5" /></span>
               <span className="leading-tight">
                 <span className="block text-[15px] font-bold">{t.cardVisit}</span>
@@ -275,7 +280,7 @@ function Categories({ site }: { site: Site }) {
                 <span className="grid size-12 place-items-center rounded-2xl bg-sky text-brand transition-colors group-hover:bg-brand group-hover:text-white"><GroupIcon group={g} className="size-6" /></span>
                 <span>
                   <span className="block text-[16px] font-bold leading-snug">{t.groups[g]}</span>
-                  <span className="block text-[14px] text-muted">{fmt(t.count, { n })}</span>
+                  <span className="block text-[14px] text-muted">{n === 1 ? t.count1 : fmt(t.count, { n })}</span>
                 </span>
               </Link>
             </li>

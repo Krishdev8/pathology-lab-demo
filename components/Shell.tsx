@@ -71,19 +71,19 @@ export function Shell({ site, page, children }: { site: Site; page: PageKey; chi
       </div>
 
       <header className="no-print relative z-30 border-b border-rule bg-white">
-        <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
-          <Link href={`${base}/`} className="flex min-h-11 flex-1 items-center lg:flex-none">
+        <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3">
+          <Link href={`${base}/`} className="flex min-h-11 flex-1 items-center xl:flex-none">
             <Logo site={site} />
           </Link>
-          <nav aria-label={t.menu} className="hidden flex-1 justify-center gap-1 lg:flex">
-            {shown.map((p) => navLink(p, "rounded-full px-3.5 py-2 text-[15px] font-semibold text-muted hover:bg-page hover:text-ink", "bg-sky !text-brand-dark"))}
+          <nav aria-label={t.menu} className="hidden flex-1 justify-center gap-0.5 xl:flex">
+            {shown.map((p) => navLink(p, "whitespace-nowrap rounded-full px-3 py-2 text-[15px] font-semibold text-muted hover:bg-page hover:text-ink", "bg-sky !text-brand-dark"))}
           </nav>
           <LangSwitcher lang={lang} root={site.root} page={page} label={t.langLabel} />
           <a href={waLink(site.wa, hello)} className="hidden min-h-11 items-center gap-2 rounded-full bg-action px-4 text-[15px] font-bold text-white hover:brightness-110 md:inline-flex">
             <IconWhatsApp className="size-5" />{t.bookWhatsApp}
           </a>
         </div>
-        <nav aria-label={t.menu} className="lg:hidden">
+        <nav aria-label={t.menu} className="xl:hidden">
           <div className="scroller mx-auto flex max-w-6xl gap-1 px-2 pb-2">
             {shown.map((p) => navLink(p, "flex min-h-11 shrink-0 items-center rounded-full px-3.5 text-[15px] font-semibold text-muted hover:bg-page", "bg-sky !text-brand-dark"))}
           </div>

@@ -82,7 +82,7 @@ export function RateTable({ tests, groups, lang, t, hay, labName, scope, wa }: P
       </div>
 
       <div className="no-print mt-4 flex flex-wrap items-center justify-between gap-2">
-        <p aria-live="polite" className="text-[15px] font-semibold text-muted">{fmt(t.count, { n: shown.length })}</p>
+        <p aria-live="polite" className="text-[15px] font-semibold text-muted">{shown.length === 1 ? t.count1 : fmt(t.count, { n: shown.length })}</p>
         <button type="button" onClick={doPrint} className="inline-flex min-h-11 items-center gap-2 rounded-full border border-rule bg-white px-4 text-[15px] font-bold text-brand-dark hover:bg-page">
           <IconPrint className="size-5" />{t.print}
         </button>
