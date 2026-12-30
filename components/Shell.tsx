@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { pitch } from "@/lib/pitch";
+import { DemoWelcome } from "./DemoWelcome";
 import type { ReactNode } from "react";
 import type { Site } from "@/lib/site";
 import { waLink } from "@/lib/site";
@@ -38,7 +40,8 @@ export function Logo({ site, light }: { site: Site; light?: boolean }) {
   );
 }
 
-export function Shell({ site, page, children }: { site: Site; page: PageKey; children: ReactNode }) {
+export function Shell({ site, page, children }: { site: Site; page: PageKey | "for-you"; children: ReactNode }) {
+  const p = pitch[site.lang];
   const { t, base, lang } = site;
   const labels: Record<PageKey, string> = {
     "": t.nav.home, rates: t.nav.rates, packages: t.nav.packages, "home-collection": t.nav.collection, about: t.nav.about,
@@ -133,9 +136,26 @@ export function Shell({ site, page, children }: { site: Site; page: PageKey; chi
       <SelectionBar scope={site.root} items={items} t={t} labName={site.name} wa={site.wa} />
 
       {site.demo && (
-        <p role="note" className="demo-label no-print fixed left-1/2 z-40 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#e9c46a] bg-[#fff7dc] px-3.5 py-1 text-[13px] font-semibold text-[#5c4300] shadow-sm md:left-4 md:translate-x-0">
-          {t.demoLabel}
+        <p role="note" className="demo-label no-print fixed left-1/2 z-40 max-w-[calc(100vw-24px)] -translate-x-1/2 truncate whitespace-nowrap rounded-full border border-[#e9c46a] bg-[#fff7dc] text-[13px] font-semibold text-[#5c4300] shadow-sm md:left-4 md:translate-x-0">
+          {page === "for-you" ? (
+            <span className="block px-3.5 py-1">{t.demoLabel}</span>
+          ) : (
+            <Link href={`${base}/for-you/`} className="block px-3.5 py-1 hover:bg-[#ffefb8]">
+              {t.demoLabel} · <span className="underline underline-offset-2">{p.pillCta}</span>
+            </Link>
+          )}
         </p>
+      )}
+      {site.demo && page !== "for-you" && (
+        <DemoWelcome
+          scope={site.root}
+          title={site.isDemoLink ? fmt(p.welcomeTitle, { lab: site.name }) : p.welcomeTitleAny}
+          text={p.welcomeText}
+          look={p.welcomeLook}
+          why={p.welcomeWhy}
+          whyHref={`${base}/for-you/`}
+          close={p.close}
+        />
       )}
 
       <nav aria-label={t.menu} className="no-print fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-rule bg-white/95 backdrop-blur md:hidden">

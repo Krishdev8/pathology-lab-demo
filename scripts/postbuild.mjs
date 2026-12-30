@@ -7,3 +7,11 @@ if ((lab.mode === "live" || demos.length === 0) && existsSync(dir)) {
   rmSync(dir, { recursive: true, force: true });
   console.log("Removed out/demo (live site or no demo labs).");
 }
+// The lab-owner sales page exists only on demo sites.
+if (lab.mode === "live") {
+  for (const l of ["en", "hi", "mr"]) {
+    const p = new URL(`../out/${l}/for-you/`, import.meta.url);
+    if (existsSync(p)) rmSync(p, { recursive: true, force: true });
+  }
+  console.log("Removed the for-you pages (live site).");
+}
